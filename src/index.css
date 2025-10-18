@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Chrome, Edge, Safari */
+#range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  background-color: white;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid white;
+  margin-top: -9px; /* to center thumb with track */
+}
+
+/* Track fill (Webkit only) */
+#range::-webkit-slider-runnable-track {
+  height: 7px;
+  border-radius: 5px;
+}
+
+/* Firefox */
+#range::-moz-range-thumb {
+  background-color: white;
+  border: 2px solid white;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#range::-moz-range-track {
+  height: 7px;
+  border-radius: 5px;
+  background-color: gray;
+}
+
